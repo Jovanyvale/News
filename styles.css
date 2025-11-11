@@ -1,0 +1,66 @@
+html {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+}
+
+header {
+    display: flex;
+    padding: 10px;
+    width: 100%;
+    background-color: rgb(230, 230, 230);
+    justify-content: center;
+}
+
+#newsContainer {
+    display: flex;
+    flex-direction: column;
+    width: 65%;
+    margin: 40px auto;
+    gap: 15px;
+}
+
+.mainDiv {
+    background-color: rgb(235, 235, 235);
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    justify-content: space-between;
+    gap: 5%;
+    display: flex;
+}
+
+.div1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.div2 {
+    margin: auto 0;
+}
+
+.url {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.author {
+    font-weight: 500;
+}
+
+.date {
+    font-weight: bold;
+}
+
+img {
+    width: 450px;
+    height: 250px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
